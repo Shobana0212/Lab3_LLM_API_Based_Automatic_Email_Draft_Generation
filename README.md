@@ -247,6 +247,3 @@ The project follows reproducible experimentation by:
 - Active learning for continuous improvement
 
 ---
-# License
-
-This project was developed for academic purposes as part of the course **MDI3003 – Advanced Predictive Analytics**.
